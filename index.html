@@ -100,7 +100,7 @@ return["Vertical 9:16 video, 8 seconds, one single unbroken shot.",
 "SUBJECT: "+cap(w[2])+". Real size: "+SIZE[o.who]+". True proportions next to the people and objects around, and only one in the picture.",
 "WHAT HAPPENS: Only one thing. "+beat+". "+hold,
 "REACTION: "+REACT[(o.who+o.ch+(o.m||0))%REACT.length]+" Nobody gets hurt."+((o.mods||[]).length?" "+BACK[o.mods[0]%BACK.length]:""),
-"LOOK: Ordinary, slightly imperfect real footage in natural light. Normal speed, real weight, feet stay on the ground. Solid things keep their shape and stay where they are.",
+"LOOK: Ordinary, slightly imperfect real footage in natural light. Normal speed, real weight, feet stay on the ground. Solid things keep their shape and stay where they are. No brand names or logos.",
 "SOUND: "+cap(c[4])+" and the natural sounds of the place. No music, no subtitles, no text on screen."].join("\n")}
 function prompt(o){const w=WHO[o.who],ch=CHAOS[o.ch],c=CAM[o.cam],beat=cap(fill(ONE[o.ch],w)),hold=o.end!=null?cap(fill(ENDS[o.end][2],w))+". Nothing else happens.":cap(w[3])+" then holds still until the end. Nothing else happens.";
 const board=[[c[0],cap(ch[4])],[w[0],beat],[ch[0],o.end!=null?cap(fill(ENDS[o.end][2],w)):cap(w[3])+" holds still. Someone panics."]];
